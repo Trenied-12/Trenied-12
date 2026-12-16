@@ -1,7 +1,3 @@
-# Hallo, ich bin Jonas 👋
-
-Ich bin Schüler (Abitur 2027) und programmiere seit 2021, angefangen mit Java. Mich interessieren vor allem Softwareentwicklung, künstliche Intelligenz und Elektrotechnik.
-
 ## Selbst entwickelt (Java)
 
 | Projekt | Worum es geht | Zeitraum |
