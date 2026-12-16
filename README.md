@@ -20,7 +20,7 @@ Seit 2026 arbeite ich auch mit KI-Werkzeugen. Die Idee, die Planung, das Testen 
 | [Battleship 2.0](https://github.com/Trenied-12/Battleship) | Online-Strategiespiel mit KI-Gegner, Fähigkeiten, Multiplayer und Ranglisten (React, TypeScript, Firebase) | [▶ Spielen](https://trenied-12.github.io/Battleship/) |
 | [Schussberater](https://github.com/Trenied-12/Schiffe-versenken-Schussberater) | Bilderkennung, Statistik und Monte-Carlo-Solver für eine Schiffe-versenken-App (Java) | |
 | [Rommikup](https://github.com/Trenied-12/Rommikup) | Online-Zahlenlegespiel für zwei Spieler in Echtzeit (JavaScript, Firebase) | [▶ Spielen](https://trenied-12.github.io/Rommikup/) |
-| [Pixel Art Canvas](https://github.com/Trenied-12/Pixel-Art) | gemeinsame Pixel-Leinwand für zwei (React, Firebase) | |
+| Pixel Art Canvas | gemeinsame Pixel-Leinwand für zwei (React, Firebase) (Repository privat) | |
 | Elternsprechtag | Buchungssystem für Elterngespräche an meiner Schule, mit IServ-Anmeldung und eigenem Server (Repository privat) | |
 
 ## Weitere Browser-Spiele
