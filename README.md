@@ -25,7 +25,7 @@ Seit 2026 arbeite ich auch mit KI-Werkzeugen. Die Idee, die Planung, das Testen 
 
 ## Weitere Browser-Spiele
 
-[Maze Game](https://github.com/Trenied-12/Maze-Game-Web) ([▶ Spielen](https://trenied-12.github.io/Maze-Game-Web/)) · [Ultimate Tic Tac Toe](https://github.com/Trenied-12/tictactoe) ([▶ Spielen](https://trenied-12.github.io/tictactoe/))
+[Maze Game](https://github.com/Trenied-12/Maze-Game-Web) ([▶ Spielen](https://trenied-12.github.io/Maze-Game-Web/))
 
 ## Werkzeuge
 
