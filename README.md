@@ -7,6 +7,7 @@
 | [Text-Editor](https://github.com/Trenied-12/Text-Editor) | Texteditor mit Extras wie Text-Generator und Rechnen | 2023 |
 | [ActionBuilder](https://github.com/Trenied-12/ActionBuilder) | Abläufe am PC aus Bausteinen bauen und automatisch abspielen | 2024 |
 | [BeGuarded](https://github.com/Trenied-12/BeGuarded) | Passwort-Manager, frühes Lernprojekt (Verschlüsselung nicht sicher, siehe README) | 2022–2023 |
+| [Chess](https://github.com/Trenied-12/Chess) | Schach mit Minimax-Computergegner | 2022 |
 
 ## Mit KI-Unterstützung (Java)
 
@@ -14,7 +15,7 @@
 |---|---|---|
 | [Schlauer-Tanken](https://github.com/Trenied-12/Schlauer-Tanken) | sammelt Spritpreise, wertet sie statistisch aus und verschickt Tank-Empfehlungen per Mail | 2026 |
 | [Lernende-KI](https://github.com/Trenied-12/Lernende-KI) | neuronales Netz mit Q-Learning, ohne KI-Bibliotheken | 2025–2026 |
-| [Chess](https://github.com/Trenied-12/Chess) | Schach mit Minimax-Computergegner, danach Neuaufbau mit Stockfish-Anbindung (UCI, FEN) | 2023–2024 |
+| [Chess](https://github.com/Trenied-12/Chess) | Neuaufbau mit Stockfish-Anbindung (UCI, FEN) | 2023–2024 |
 
 ## Mit Claude Code entwickelt
 
