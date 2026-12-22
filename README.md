@@ -7,7 +7,7 @@
 | [Text-Editor](https://github.com/Trenied-12/Text-Editor) | Texteditor mit Extras wie Text-Generator und Rechnen | 2023 |
 | [ActionBuilder](https://github.com/Trenied-12/ActionBuilder) | Abläufe am PC aus Bausteinen bauen und automatisch abspielen | 2024 |
 | [BeGuarded](https://github.com/Trenied-12/BeGuarded) | Passwort-Manager, frühes Lernprojekt (Verschlüsselung nicht sicher, siehe README) | 2022–2023 |
-| [Chess](https://github.com/Trenied-12/Chess) | Schach mit Minimax-Computergegner | 2022 |
+| [Chess](https://github.com/Trenied-12/Chess) | Schach mit Minimax-Computergegner | 2022–2023 |
 
 ## Mit KI-Unterstützung (Java)
 
